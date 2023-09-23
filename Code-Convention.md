@@ -1,5 +1,5 @@
 ## Code Convention
-default
+default로 tab size = 4
 ## 자동 정렬
 
 IntelliJ
