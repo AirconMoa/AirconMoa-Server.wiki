@@ -2,25 +2,7 @@
 
 ```
 type #이슈번호 subject
-
-body 
-
-footer(이슈 트래커)
-
-ex)
-Feat #이슈번호 "소셜 로그인 기능 구현"
-
-구글, 카카오, 네이버 로그인 기능 개발
-
-Resolves: #100
 ```
-
-이슈 트래커
-
-- Fixes: 이슈 수정중
-- Resolves: 이슈 해결
-- Ref: 참고할 이슈 있을 때
-- Related to: 해당 커밋에 관련된 이슈번호
 
 ### Commit Type
 
